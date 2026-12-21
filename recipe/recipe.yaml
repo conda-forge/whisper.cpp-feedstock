@@ -1,6 +1,6 @@
 context:
   name: whisper.cpp
-  version: "1.9.3"
+  version: "1.9.4"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/ggml-org/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 1650f884effba487025143bd8facd2f9fb40a83b3737a732803c67a8d659d9c0
+  sha256: 57e280cee375ab02425b806ad5146b99f6eb9357e3c2b31357c8a6af2e2e44ae
 
 build:
   number: 0
@@ -43,7 +43,7 @@ build:
             -DWHISPER_BUILD_TESTS=OFF ^
             -DWHISPER_BUILD_SERVER=OFF ^
             -DGGML_CUDA=${{ "ON" if cuda_compiler_version != "None" else "OFF" }} ^
-            ${{ '-DCMAKE_CUDA_ARCHITECTURES="61;70;75;80;86;89;90"' if cuda_compiler_version != "None" else '' }} ^
+            ${{ '-DCMAKE_CUDA_ARCHITECTURES="' ~ ('75;80;86;89;90' if match(cuda_compiler_version, '>=13') else '61;70;75;80;86;89;90') ~ '"' if cuda_compiler_version != "None" else '' }} ^
             ${{ '-DCMAKE_CUDA_FLAGS="-w -Xcompiler /W0"' if cuda_compiler_version != "None" else '' }} ^
             %CMAKE_ARGS% || exit 1
         cmake --build build -- -j2 || exit 1
