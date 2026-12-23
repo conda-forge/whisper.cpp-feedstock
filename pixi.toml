@@ -5,7 +5,7 @@
 
 [workspace]
 name = "whisper.cpp-feedstock"
-version = "2026.9.10"  # conda-smithy version used to generate this file
+version = "2026.12.22"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/whisper.cpp-feedstock"
 authors = ["@conda-forge/whisper.cpp"]
 channels = ["conda-forge"]
@@ -29,6 +29,7 @@ description = "Lint the feedstock recipe"
 [feature.build.dependencies]
 conda-build = ">=26.3"
 conda-forge-ci-setup = "4.*"
+python = "3.14.*"
 rattler-build = "*"
 
 [feature.build.tasks.inspect-all]
@@ -55,15 +56,15 @@ description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implblisc_
 [feature.build.tasks."inspect-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"
-[feature.build.tasks."build-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-64"
-description = "Build whisper.cpp-feedstock with variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-64"
-description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"
+[feature.build.tasks."build-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-64"
+description = "Build whisper.cpp-feedstock with variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-64"
+description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implblisc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"
 [feature.build.tasks."build-linux_64_blas_implmklc_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implmklc_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14.yaml --target-platform linux-64"
 description = "Build whisper.cpp-feedstock with variant linux_64_blas_implmklc_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14 directly (without setup scripts)"
@@ -82,15 +83,15 @@ description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implmklc_c
 [feature.build.tasks."inspect-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"
-[feature.build.tasks."build-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-64"
-description = "Build whisper.cpp-feedstock with variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-64"
-description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"
+[feature.build.tasks."build-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-64"
+description = "Build whisper.cpp-feedstock with variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-64"
+description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implmklc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"
 [feature.build.tasks."build-linux_64_blas_implopenblasc_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14.yaml --target-platform linux-64"
 description = "Build whisper.cpp-feedstock with variant linux_64_blas_implopenblasc_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14 directly (without setup scripts)"
@@ -109,15 +110,15 @@ description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implopenbl
 [feature.build.tasks."inspect-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"
-[feature.build.tasks."build-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-64"
-description = "Build whisper.cpp-feedstock with variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-64"
-description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"
+[feature.build.tasks."build-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-64"
+description = "Build whisper.cpp-feedstock with variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-64"
+description = "Debug whisper.cpp-feedstock with variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant linux_64_blas_implopenblasc_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14.yaml --target-platform linux-aarch64"
 description = "Build whisper.cpp-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14 directly (without setup scripts)"
@@ -136,15 +137,15 @@ description = "Debug whisper.cpp-feedstock with variant linux_aarch64_c_compiler
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-aarch64"
-description = "Build whisper.cpp-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml --target-platform linux-aarch64"
-description = "Debug whisper.cpp-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-aarch64"
+description = "Build whisper.cpp-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml --target-platform linux-aarch64"
+description = "Debug whisper.cpp-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15"
 [feature.build.tasks."build-linux_ppc64le_"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_ppc64le_.yaml --target-platform linux-ppc64le"
 description = "Build whisper.cpp-feedstock with variant linux_ppc64le_ directly (without setup scripts)"
@@ -181,15 +182,15 @@ description = "Debug whisper.cpp-feedstock with variant win_64_blas_implbliscuda
 [feature.build.tasks."inspect-win_64_blas_implbliscuda_compiler_version12.9"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version12.9.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implbliscuda_compiler_version12.9"
-[feature.build.tasks."build-win_64_blas_implbliscuda_compiler_version13.0"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version13.0.yaml --target-platform win-64"
-description = "Build whisper.cpp-feedstock with variant win_64_blas_implbliscuda_compiler_version13.0 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_blas_implbliscuda_compiler_version13.0"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version13.0.yaml --target-platform win-64"
-description = "Debug whisper.cpp-feedstock with variant win_64_blas_implbliscuda_compiler_version13.0 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_blas_implbliscuda_compiler_version13.0"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version13.0.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implbliscuda_compiler_version13.0"
+[feature.build.tasks."build-win_64_blas_implbliscuda_compiler_version13.4"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version13.4.yaml --target-platform win-64"
+description = "Build whisper.cpp-feedstock with variant win_64_blas_implbliscuda_compiler_version13.4 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_blas_implbliscuda_compiler_version13.4"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version13.4.yaml --target-platform win-64"
+description = "Debug whisper.cpp-feedstock with variant win_64_blas_implbliscuda_compiler_version13.4 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_blas_implbliscuda_compiler_version13.4"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implbliscuda_compiler_version13.4.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implbliscuda_compiler_version13.4"
 [feature.build.tasks."build-win_64_blas_implbliscuda_compiler_versionNone"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implbliscuda_compiler_versionNone.yaml --target-platform win-64"
 description = "Build whisper.cpp-feedstock with variant win_64_blas_implbliscuda_compiler_versionNone directly (without setup scripts)"
@@ -208,15 +209,15 @@ description = "Debug whisper.cpp-feedstock with variant win_64_blas_implmklcuda_
 [feature.build.tasks."inspect-win_64_blas_implmklcuda_compiler_version12.9"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version12.9.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implmklcuda_compiler_version12.9"
-[feature.build.tasks."build-win_64_blas_implmklcuda_compiler_version13.0"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version13.0.yaml --target-platform win-64"
-description = "Build whisper.cpp-feedstock with variant win_64_blas_implmklcuda_compiler_version13.0 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_blas_implmklcuda_compiler_version13.0"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version13.0.yaml --target-platform win-64"
-description = "Debug whisper.cpp-feedstock with variant win_64_blas_implmklcuda_compiler_version13.0 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_blas_implmklcuda_compiler_version13.0"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version13.0.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implmklcuda_compiler_version13.0"
+[feature.build.tasks."build-win_64_blas_implmklcuda_compiler_version13.4"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version13.4.yaml --target-platform win-64"
+description = "Build whisper.cpp-feedstock with variant win_64_blas_implmklcuda_compiler_version13.4 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_blas_implmklcuda_compiler_version13.4"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version13.4.yaml --target-platform win-64"
+description = "Debug whisper.cpp-feedstock with variant win_64_blas_implmklcuda_compiler_version13.4 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_blas_implmklcuda_compiler_version13.4"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implmklcuda_compiler_version13.4.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implmklcuda_compiler_version13.4"
 [feature.build.tasks."build-win_64_blas_implmklcuda_compiler_versionNone"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implmklcuda_compiler_versionNone.yaml --target-platform win-64"
 description = "Build whisper.cpp-feedstock with variant win_64_blas_implmklcuda_compiler_versionNone directly (without setup scripts)"
@@ -235,15 +236,15 @@ description = "Debug whisper.cpp-feedstock with variant win_64_blas_implopenblas
 [feature.build.tasks."inspect-win_64_blas_implopenblascuda_compiler_version12.9"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version12.9.yaml"
 description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implopenblascuda_compiler_version12.9"
-[feature.build.tasks."build-win_64_blas_implopenblascuda_compiler_version13.0"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version13.0.yaml --target-platform win-64"
-description = "Build whisper.cpp-feedstock with variant win_64_blas_implopenblascuda_compiler_version13.0 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_blas_implopenblascuda_compiler_version13.0"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version13.0.yaml --target-platform win-64"
-description = "Debug whisper.cpp-feedstock with variant win_64_blas_implopenblascuda_compiler_version13.0 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_blas_implopenblascuda_compiler_version13.0"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version13.0.yaml"
-description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implopenblascuda_compiler_version13.0"
+[feature.build.tasks."build-win_64_blas_implopenblascuda_compiler_version13.4"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version13.4.yaml --target-platform win-64"
+description = "Build whisper.cpp-feedstock with variant win_64_blas_implopenblascuda_compiler_version13.4 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_blas_implopenblascuda_compiler_version13.4"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version13.4.yaml --target-platform win-64"
+description = "Debug whisper.cpp-feedstock with variant win_64_blas_implopenblascuda_compiler_version13.4 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_blas_implopenblascuda_compiler_version13.4"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_version13.4.yaml"
+description = "List contents of whisper.cpp-feedstock packages built for variant win_64_blas_implopenblascuda_compiler_version13.4"
 [feature.build.tasks."build-win_64_blas_implopenblascuda_compiler_versionNone"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_blas_implopenblascuda_compiler_versionNone.yaml --target-platform win-64"
 description = "Build whisper.cpp-feedstock with variant win_64_blas_implopenblascuda_compiler_versionNone directly (without setup scripts)"
